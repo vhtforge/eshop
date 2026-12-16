@@ -1,0 +1,77 @@
+<html>    
+ <head>    
+ <META content="text/html; charset=iso-8859-1" http-equiv=Content-Type>        
+  <title>Pantalla Detalle Artículo
+  </title>
+<script>
+function compra()
+{
+AVS002(document.forms['jVS002'].aVS002.value,document.forms[0].name,document.forms["jVS002"].subtotal.value);
+}
+function AVS002(cantidad,formulario,subtotal){
+if (cantidad<=0)
+{
+    alert("NÚMERO ARTÍCULOS>0");
+}
+else
+{
+precio_opciones(formulario);
+window.opener.parent.frames['cesta'].cesta(7,opciones,cantidad,formulario,subtotal);
+window.close();
+}
+};
+</script>
+
+
+<script src='fx1online0.js'></script>    
+ </head>    
+ <BODY text=#000000 vLink=#000080 aLink=#000080 link=#000080 bgColor=#ffffff onLoad=carga_opciones()><form name='jVS002'>
+<input type=hidden name=subtotal value=0>
+<CENTER><FONT face="Tempus Sans ITC" size=+0><B>Detalles Art.&nbsp;ab-shop 
+</B></FONT></CENTER>
+<CENTER>
+<TABLE cellSpacing=2 cellPadding=4 width="85%" border=0>
+  <TBODY>
+  <TR>
+    <TH background="" colSpan=3><FONT 
+      face="Tempus Sans ITC"></FONT></TH></TR>
+  <TR>
+    <TD background="" rowSpan=2>
+      <CENTER><FONT face="Tempus Sans ITC" size=+0>VS002<BR></FONT><TEXTAREA id=cuenta style="BORDER-TOP-WIDTH: 0px; BORDER-LEFT-WIDTH: 0px; FONT-SIZE: 12px; BORDER-BOTTOM-WIDTH: 0px; OVERFLOW: auto; WIDTH: 241px; COLOR: #000000; HEIGHT: 136px; BORDER-RIGHT-WIDTH: 0px; font-face: Courier New" name=cuenta rows=5 readOnly cols=22></textarea><FONT face="Tempus Sans ITC"> </FONT> </CENTER></TD></TR>
+  <TR>
+    <TD width=100 background="" colSpan=2>
+      <CENTER><FONT face="Tempus Sans ITC"><IMG  style=" 154px;  152px" height=110 alt='ab-shop' src='img/ab-shop.jpg' width =100 > 
+      </FONT> 
+      </CENTER></TD></TR>
+  <TR>
+    <TD width="100%" background="" colSpan=3>
+      <P align=center><FONT 
+      face="Tempus Sans ITC"><P><FONT face=Tahoma><FONT size=1><STRONG>Sus características más importantes 
+son:<BR><BR></STRONG>- Ilimitados artículos *<BR>- Ilimitadas agrupaciones de 
+artículos *<BR>- Ilimitados campos para cada articulo <BR>- Ilimitadas opciones 
+y subopciones para cada articulo <BR>- Ilimitadas formas de pago <BR>- 
+Ilimitadas formas de envío <BR>- Ilimitadas monedas y conversión de cambio 
+automático <BR>- Versión Lite de AB-menucreator, creación de menús DHTML 
+avanzados. *<BR>- Generación de gastos de envío según país destino y/o forma de 
+envío <BR>- Cargo de impuestos adicionales según país de destino. <BR>- 
+Diferentes tipos de Impuestos por artículos. <BR>- Opción de validación a través 
+de Banco Online <BR>- Buscador de productos <BR>- Validación de pago a través de 
+paginas segura SSL y banco On-line. <BR>- Asistentes para la creación de 
+botones, Banners, imágenes, etc. <BR>- Ficha de artículo configurable. <BR>- 
+Formulario Compra configurable. <BR>- Generación de tiendas en múltiples 
+idiomas. <BR>- Descuentos por peso, unidades o precio <BR>- Compra mínima <BR>- 
+Importación de artículos desde otras bases de datos. <BR>- Copia de seguridad 
+<BR>- Plantillas de diseños incluidas. <BR>- Afiliados. <BR>- Mantenimiento 
+Off-line <BR>- Cesta de productos seleccionados.<BR>- Edición de páginas en 
+formato visual WYSIWYG<BR>- Editor avanzado de paginas en modo HTML<BR>- 
+Opciones de promoción, exposición y nuevo artículo<BR>- Publicación automática 
+de la tienda. Cliente FTP incorporado<BR>- Etc</FONT></FONT></P></FONT></P></TD>
+  <TR>
+    <TD align=middle background="" colSpan=3>
+      <P 
+      align=center><INPUT  type=button value=Cerrar onClick=window.close()><FONT 
+      face="Tempus Sans ITC">&nbsp;</FONT><INPUT 
+       value='1' name='aVS002' size=5 value=1 name=""><FONT face="Tempus Sans ITC"> </FONT> <INPUT   onClick='compra();return false;' type=button value=Compra></FORM></P></TD></TR></TBODY></TABLE></CENTER>
+<P align=center><FONT face="Tempus Sans ITC" size=1><FONT face="Arial Narrow">Copyright (c) 2006 Software-Shop. 
+All rights reserved.</FONT>&nbsp;</FONT></P>
+</BODY></form>

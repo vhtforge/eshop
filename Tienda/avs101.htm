@@ -1,0 +1,76 @@
+<html>    
+ <head>    
+ <META content="text/html; charset=iso-8859-1" http-equiv=Content-Type>        
+  <title>Pantalla Detalle Artículo        
+  </title>
+<script>
+function compra()
+{
+AVS101(document.forms['jVS101'].aVS101.value,document.forms[0].name,document.forms["jVS101"].subtotal.value);
+}
+function AVS101(cantidad,formulario,subtotal){
+if (cantidad<=0)
+{
+    alert("NÚMERO ARTÍCULOS>0");
+}
+else
+{
+precio_opciones(formulario);
+window.opener.parent.frames['cesta'].cesta(1,opciones,cantidad,formulario,subtotal);
+window.close();
+}
+};
+</script>
+
+
+<script src='fx2offline0.js'></script>    
+ </head>    
+ <BODY text=#000000 vLink=#000080 aLink=#000080 link=#000080 bgColor=#ffffff onLoad=carga_opciones()><form name='jVS101'>
+<input type=hidden name=subtotal value=0>
+<CENTER><FONT face="Tempus Sans ITC" size=+0><B>Detalles Art.&nbsp;Everest 
+</B></FONT></CENTER>
+<CENTER>
+<TABLE cellSpacing=2 cellPadding=4 width="85%" border=0>
+  <TBODY>
+  <TR>
+    <TH background="" colSpan=3><FONT 
+      face="Tempus Sans ITC"></FONT></TH></TR>
+  <TR>
+    <TD background="" rowSpan=2>
+      <CENTER><FONT face="Tempus Sans ITC" size=+0>VS101<BR></FONT><TEXTAREA id=cuenta style="BORDER-TOP-WIDTH: 0px; BORDER-LEFT-WIDTH: 0px; FONT-SIZE: 12px; BORDER-BOTTOM-WIDTH: 0px; OVERFLOW: auto; WIDTH: 241px; COLOR: #000000; HEIGHT: 136px; BORDER-RIGHT-WIDTH: 0px; font-face: Courier New" name=cuenta rows=5 readOnly cols=22></textarea><FONT face="Tempus Sans ITC"> </FONT> </CENTER></TD></TR>
+  <TR>
+    <TD width=100 background="" colSpan=2>
+      <CENTER><FONT face="Tempus Sans ITC"><IMG  style=" 154px;  152px" height=122 alt='Everest' src='img/everest.jpg' width =107 > 
+      </FONT> 
+      </CENTER></TD></TR>
+  <TR>
+    <TD width="100%" background="" colSpan=3>
+      <P align=center><FONT 
+      face="Tempus Sans ITC"><P>&nbsp;</P>
+<UL>
+  <LI class=normaltext><FONT face=Tahoma size=1>Es la <SPAN 
+  class=normaltextbold>única herramienta</SPAN> que necesitas para vender tus 
+  productos o servicios via Internet con una personalización especial de acuerdo 
+  a los requerimientos de diseño de tu empresa. </FONT>
+  <LI class=normaltext><FONT face=Tahoma size=1>Es un <SPAN 
+  class=normaltextbold>sitio de calidad</SPAN> en Internet con dominio propio, 
+  ej: tu_empresa.com, que permite tener una imágen empresarial con un alto nivel 
+  tecnológico las 24 horas los 365 dias del año. </FONT>
+  <LI class=normaltext><FONT face=Tahoma size=1>Tienda Virtual Premium tiene 
+  todas las características del </FONT><FONT face=Tahoma size=1>modelo 
+  Plus</FONT><FONT face=Tahoma size=1> con las siguientes diferencias: </FONT>
+  <UL>
+    <LI><FONT face=Tahoma size=1>Puedes presentar de<SPAN class=normaltextbold> 
+    1 hasta 1000 productos o servicios</SPAN>. </FONT>
+    <LI><FONT face=Tahoma size=1>La portada, así como los interiores son 
+    personalizados de acuerdo a los colores corporativos de tu empresa, logotipo 
+    e imágenes representativas. </FONT></LI></UL></LI></UL></FONT></P></TD>
+  <TR>
+    <TD align=middle background="" colSpan=3>
+      <P 
+      align=center><INPUT  type=button value=Cerrar onClick=window.close()><FONT 
+      face="Tempus Sans ITC">&nbsp;</FONT><INPUT 
+       value='1' name='aVS101' size=5 value=1 name=""><FONT face="Tempus Sans ITC"> </FONT> <INPUT   onClick='compra();return false;' type=button value=Compra></FORM></P></TD></TR></TBODY></TABLE></CENTER>
+<P align=center><FONT face="Tempus Sans ITC" size=1><FONT face="Arial Narrow">Copyright (c) 2006 Software-Shop. 
+All rights reserved.</FONT>&nbsp;</FONT></P>
+</BODY></form>

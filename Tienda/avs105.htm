@@ -1,0 +1,326 @@
+<html>    
+ <head>    
+ <META content="text/html; charset=iso-8859-1" http-equiv=Content-Type>        
+  <title>Pantalla Detalle Artículo        
+  </title>
+<script>
+function compra()
+{
+AVS105(document.forms['jVS105'].aVS105.value,document.forms[0].name,document.forms["jVS105"].subtotal.value);
+}
+function AVS105(cantidad,formulario,subtotal){
+if (cantidad<=0)
+{
+    alert("NÚMERO ARTÍCULOS>0");
+}
+else
+{
+precio_opciones(formulario);
+window.opener.parent.frames['cesta'].cesta(5,opciones,cantidad,formulario,subtotal);
+window.close();
+}
+};
+</script>
+
+
+<script src='fx2offline2.js'></script>    
+ </head>    
+ <BODY text=#000000 vLink=#000080 aLink=#000080 link=#000080 bgColor=#ffffff onLoad=carga_opciones()><form name='jVS105'>
+<input type=hidden name=subtotal value=0>
+<CENTER><FONT face="Tempus Sans ITC" size=+0><B>Detalles Art.&nbsp;Eurofull 
+</B></FONT></CENTER>
+<CENTER>
+<TABLE cellSpacing=2 cellPadding=4 width="85%" border=0>
+  <TBODY>
+  <TR>
+    <TH background="" colSpan=3><FONT 
+      face="Tempus Sans ITC"></FONT></TH></TR>
+  <TR>
+    <TD background="" rowSpan=2>
+      <CENTER><FONT face="Tempus Sans ITC" size=+0>VS105<BR></FONT><TEXTAREA id=cuenta style="BORDER-TOP-WIDTH: 0px; BORDER-LEFT-WIDTH: 0px; FONT-SIZE: 12px; BORDER-BOTTOM-WIDTH: 0px; OVERFLOW: auto; WIDTH: 241px; COLOR: #000000; HEIGHT: 136px; BORDER-RIGHT-WIDTH: 0px; font-face: Courier New" name=cuenta rows=5 readOnly cols=22></textarea><FONT face="Tempus Sans ITC"> </FONT> </CENTER></TD></TR>
+  <TR>
+    <TD width=100 background="" colSpan=2>
+      <CENTER>
+        <img src="img/eurofull.jpg" width="83" height="89">
+      </CENTER></TD></TR>
+  <TR>
+    <TD width="100%" background="" colSpan=3>
+      <P align=center><FONT 
+      face="Tempus Sans ITC"><P>
+<TABLE cellSpacing=0 cellPadding=0 width="90%" align=center>
+  
+  <TR>
+    <TD class=letratexto colSpan=2><SPAN class=Estilo1><FONT face=Tahoma 
+      size=1><STRONG>Se administra 100% desde su navegador 
+      </STRONG></FONT></SPAN></TD></TR>
+  <TR>
+    <TD class=letratexto colSpan=2><SPAN class=Estilo1><FONT face=Tahoma><FONT 
+      size=1><STRONG><IMG height=6 alt="soluciones de ecommerce" 
+      src="../img/ecommerce.gif" width=11>Incluye 2 sitios multi 
+      idiomas</STRONG></FONT></FONT></SPAN></TD></TR>
+  <TR>
+    <TD class=letratexto colSpan=2><SPAN class=Estilo1><FONT face=Tahoma 
+      size=1><STRONG><IMG height=6 alt="soluciones de ecommerce" 
+      src="../img/ecommerce.gif" width=11>Cambio online de todas las frases y 
+      palabras </STRONG></FONT></SPAN></TD></TR>
+  <TR>
+    <TD class=letratexto colSpan=2><SPAN class=Estilo1><FONT face=Tahoma 
+      size=1><STRONG><IMG height=6 alt="soluciones de ecommerce" 
+      src="../img/ecommerce.gif" width=11>Cambio en el acto hasta 65 
+      combinaciones estéticas en su sitio </STRONG></FONT></SPAN></TD></TR>
+  <TR>
+    <TD class=letratexto colSpan=2><SPAN class=Estilo1><FONT face=Tahoma 
+      size=1><STRONG><IMG height=6 alt="soluciones de ecommerce" 
+      src="../img/ecommerce.gif" width=11>Cambio en el acto de todos los bloques 
+      del sitio</STRONG></FONT></SPAN></TD></TR>
+  <TR>
+    <TD class=letratexto colSpan=2><SPAN class=Estilo1><FONT face=Tahoma 
+      size=1><STRONG><IMG height=6 alt="soluciones de ecommerce" 
+      src="../img/ecommerce.gif" width=11>Cambio integral del contenido y textos 
+      de los botones </STRONG></FONT></SPAN></TD></TR>
+  <TR>
+    <TD class=letratexto colSpan=2><SPAN class=Estilo1><FONT face=Tahoma 
+      size=1><STRONG><IMG height=6 alt="soluciones de ecommerce" 
+      src="../img/ecommerce.gif" width=11>Generador automático de preguntas 
+      frecuentes </STRONG></FONT></SPAN></TD></TR>
+  <TR>
+    <TD class=letratexto colSpan=2><SPAN class=Estilo1><FONT face=Tahoma><FONT 
+      size=1><STRONG><IMG height=6 alt="soluciones de ecommerce" 
+      src="../img/ecommerce.gif" width=11>Gestión de CSS y 
+      Jscript</STRONG></FONT></FONT></SPAN></TD></TR>
+  <TR>
+    <TD class=letratexto colSpan=2><SPAN class=Estilo1><FONT face=Tahoma 
+      size=1><STRONG><IMG height=6 alt="soluciones de ecommerce" 
+      src="../img/ecommerce.gif" width=11>Presentación inicial del sitio 
+      </STRONG></FONT></SPAN></TD></TR>
+  <TR>
+    <TD class=letratexto colSpan=2><SPAN class=Estilo1><FONT face=Tahoma><FONT 
+      size=1><STRONG><IMG height=6 alt="soluciones de ecommerce" 
+      src="../img/ecommerce.gif" width=11>Creación dinámica de formulario de 
+      contáctemos</STRONG></FONT></FONT></SPAN></TD></TR>
+  <TR>
+    <TD class=letratexto colSpan=2><SPAN class=Estilo1><FONT face=Tahoma><FONT 
+      size=1><STRONG><IMG height=6 alt="soluciones de ecommerce" 
+      src="../img/ecommerce.gif" width=11>Detección automática del país de 
+      procedencia del visitante</STRONG></FONT></FONT></SPAN></TD></TR>
+  <TR>
+    <TD class=letratexto colSpan=2><SPAN class=Estilo1><FONT face=Tahoma 
+      size=1><STRONG><IMG height=6 alt="soluciones de ecommerce" 
+      src="../img/ecommerce.gif" width=11>Visualización de los precios en 2 
+      monedas simultáneas</STRONG></FONT></SPAN></TD></TR>
+  <TR>
+    <TD class=letratexto colSpan=2><FONT face=Tahoma><FONT 
+      size=1><STRONG><SPAN class=Estilo1><IMG height=6 
+      alt="soluciones de ecommerce" src="../img/ecommerce.gif" width=11>Unidad 
+      de moneda configurable</SPAN> <SPAN class=Estilo1>manualmente o según país 
+      de procedencia </SPAN></STRONG></FONT></FONT></TD></TR>
+  <TR>
+    <TD class=letratexto colSpan=2><SPAN class=Estilo1><FONT face=Tahoma><FONT 
+      size=1><STRONG><IMG height=6 alt="soluciones de ecommerce" 
+      src="../img/ecommerce.gif" width=11>Configuración de segunda moneda y 
+      precio informativo</STRONG></FONT></FONT></SPAN></TD></TR>
+  <TR>
+    <TD class=letratexto colSpan=2><SPAN class=Estilo1><FONT face=Tahoma 
+      size=1><STRONG><IMG height=6 alt="soluciones de ecommerce" 
+      src="../img/ecommerce.gif" width=11>Conversión de divisas para el segundo 
+      idioma</STRONG></FONT></SPAN></TD></TR>
+  <TR>
+    <TD class=letratexto colSpan=2><SPAN class=Estilo1><FONT face=Tahoma><FONT 
+      size=1><STRONG><IMG height=6 alt="soluciones de ecommerce" 
+      src="../img/ecommerce.gif" width=11>Incorporación de noticias 
+      breves</STRONG></FONT></FONT></SPAN></TD></TR>
+  <TR>
+    <TD class=letratexto colSpan=2><SPAN class=Estilo1><FONT face=Tahoma 
+      size=1><STRONG><IMG height=6 alt="soluciones de ecommerce" 
+      src="../img/ecommerce.gif" width=11>Gestión de imágenes y archivos 
+      </STRONG></FONT></SPAN></TD></TR>
+  <TR>
+    <TD class=letratexto colSpan=2><SPAN class=Estilo1><FONT face=Tahoma><FONT 
+      size=1><STRONG><IMG height=6 alt="soluciones de ecommerce" 
+      src="../img/ecommerce.gif" width=11>Colocación de una 
+      marquesina</STRONG></FONT></FONT></SPAN></TD></TR>
+  <TR>
+    <TD class=letratexto colSpan=2><SPAN class=Estilo1><FONT face=Tahoma><FONT 
+      size=1><STRONG><IMG height=6 alt="soluciones de ecommerce" 
+      src="../img/ecommerce.gif" width=11>Edición online de páginas 
+      web</STRONG></FONT></FONT></SPAN></TD></TR>
+  <TR>
+    <TD class=letratexto colSpan=2><SPAN class=Estilo1><FONT face=Tahoma 
+      size=1><STRONG><IMG height=6 alt="soluciones de ecommerce" 
+      src="../img/ecommerce.gif" width=11>Páginas web primarias (quienes somos, 
+      contáctenos, etc)</STRONG></FONT></SPAN></TD></TR>
+  <TR>
+    <TD class=letratexto colSpan=2><SPAN class=Estilo1><FONT face=Tahoma 
+      size=1><STRONG><IMG height=6 alt="soluciones de ecommerce" 
+      src="../img/ecommerce.gif" width=11>Foro de discusión con categorías 
+      ilimitada</STRONG></FONT></SPAN></TD></TR>
+  <TR>
+    <TD class=letratexto colSpan=2><SPAN class=Estilo1><FONT face=Tahoma 
+      size=1><STRONG><IMG height=6 alt="soluciones de ecommerce" 
+      src="../img/ecommerce.gif" width=11>Zona "agregar a favoritos" 
+      </STRONG></FONT></SPAN></TD></TR>
+  <TR>
+    <TD class=letratexto colSpan=2><SPAN class=Estilo1><FONT face=Tahoma 
+      size=1><STRONG><IMG height=6 alt="soluciones de ecommerce" 
+      src="../img/ecommerce.gif" width=11>Links "Recomendar este 
+      sitio"</STRONG></FONT></SPAN></TD></TR>
+  <TR>
+    <TD class=letratexto colSpan=2><SPAN class=Estilo1><FONT face=Tahoma 
+      size=1><STRONG><IMG height=6 alt="soluciones de ecommerce" 
+      src="../img/ecommerce.gif" width=11>Permite incorporar nuevos 
+      administradores del sistema</STRONG></FONT></SPAN></TD></TR>
+  <TR>
+    <TD class=letratexto colSpan=2><SPAN class=Estilo1><FONT face=Tahoma 
+      size=1><STRONG><IMG height=6 alt="soluciones de ecommerce" 
+      src="../img/ecommerce.gif" width=11>Puede crear ilimitadas páginas web 
+      (incluido código html)</STRONG></FONT></SPAN></TD></TR>
+  <TR>
+    <TD class=letratexto colSpan=2><SPAN class=Estilo1><FONT face=Tahoma 
+      size=1><STRONG><IMG height=6 alt="soluciones de ecommerce" 
+      src="../img/ecommerce.gif" width=11>Personalización de su logo, cabecera 
+      del sitio y pie de página </STRONG></FONT></SPAN></TD></TR>
+  <TR>
+    <TD class=letratexto colSpan=2><SPAN class=Estilo1><FONT face=Tahoma><FONT 
+      size=1><STRONG><IMG height=6 alt="soluciones de ecommerce" 
+      src="../img/ecommerce.gif" width=11>Servicio de 
+      encuestas</STRONG></FONT></FONT></SPAN></TD></TR>
+  <TR>
+    <TD class=letratexto colSpan=2><SPAN class=Estilo1><FONT face=Tahoma><FONT 
+      size=1><STRONG><IMG height=6 alt="soluciones de ecommerce" 
+      src="../img/ecommerce.gif" width=11>Servicio de envío de 
+      postales</STRONG></FONT></FONT></SPAN></TD></TR>
+  <TR>
+    <TD colSpan=2><FONT face=Tahoma 
+size=1><STRONG>&nbsp;</STRONG></FONT></TD></TR>
+  <TR>
+    <TD colSpan=2><SPAN class=letratitulo><FONT face=Tahoma 
+      size=1><STRONG>Gestión de Productos </STRONG></FONT></SPAN></TD></TR>
+  <TR>
+    <TD class=letratexto colSpan=2><SPAN class=Estilo1><FONT face=Tahoma 
+      size=1><STRONG><IMG height=6 alt="soluciones de ecommerce" 
+      src="../img/ecommerce.gif" width=11>Manejos de rubros y subrubros 
+      ilimitados </STRONG></FONT></SPAN></TD></TR>
+  <TR>
+    <TD class=letratexto colSpan=2><FONT face=Tahoma><FONT 
+      size=1><STRONG><SPAN class=Estilo1><IMG height=6 
+      alt="soluciones de ecommerce" src="../img/ecommerce.gif" width=11>Gestión 
+      de ventas de hasta 2000 productos</SPAN><SPAN class=Estilo4> (por mas 
+      productos consultar!!) </SPAN></STRONG></FONT></FONT></TD></TR>
+  <TR>
+    <TD class=letratexto colSpan=2><SPAN class=Estilo1><FONT face=Tahoma><FONT 
+      size=1><STRONG><IMG height=6 alt="soluciones de ecommerce" 
+      src="../img/ecommerce.gif" width=11>Gestión automática de carrito de 
+      compras</STRONG></FONT></FONT></SPAN></TD></TR>
+  <TR>
+    <TD class=letratexto colSpan=2><SPAN class=Estilo1><FONT face=Tahoma><FONT 
+      size=1><STRONG><IMG height=6 alt="soluciones de ecommerce" 
+      src="../img/ecommerce.gif" width=11>Personalización de contenido en los 
+      procesos de compra</STRONG></FONT></FONT></SPAN></TD></TR>
+  <TR>
+    <TD class=letratexto colSpan=2><SPAN class=Estilo1><FONT face=Tahoma 
+      size=1><STRONG><IMG height=6 alt="soluciones de ecommerce" 
+      src="../img/ecommerce.gif" width=11>Buscador de productos, por rubro, 
+      palabras código o descripción</STRONG></FONT></SPAN></TD></TR>
+  <TR>
+    <TD class=letratexto colSpan=2><SPAN class=Estilo1><FONT face=Tahoma 
+      size=1><STRONG><IMG height=6 alt="soluciones de ecommerce" 
+      src="../img/ecommerce.gif" width=11>Buscador avanzado de 
+      productos</STRONG></FONT></SPAN></TD></TR>
+  <TR>
+    <TD class=letratexto colSpan=2><SPAN class=Estilo1><FONT face=Tahoma 
+      size=1><STRONG><IMG height=6 alt="soluciones de ecommerce" 
+      src="../img/ecommerce.gif" width=11>Migración de productos de 
+      categorías</STRONG></FONT></SPAN></TD></TR>
+  <TR>
+    <TD class=letratexto colSpan=2><SPAN class=Estilo1><FONT face=Tahoma 
+      size=1><STRONG><IMG height=6 alt="soluciones de ecommerce" 
+      src="../img/ecommerce.gif" width=11>Sistema de registro de clientes 
+      (compra rápida)</STRONG></FONT></SPAN></TD></TR>
+  <TR>
+    <TD class=letratexto colSpan=2><SPAN class=Estilo1><FONT face=Tahoma 
+      size=1><STRONG><IMG height=6 alt="soluciones de ecommerce" 
+      src="../img/ecommerce.gif" width=11>Modulo BtoB (hasta 20 diferentes 
+      grupos de usuarios) Ej.. Mayoristas, distribuidores, 
+      etc</STRONG></FONT></SPAN></TD></TR>
+  <TR>
+    <TD class=letratexto colSpan=2><SPAN class=Estilo1><FONT face=Tahoma 
+      size=1><STRONG><IMG height=6 alt="soluciones de ecommerce" 
+      src="../img/ecommerce.gif" width=11>Gestión de diferentes productos para 
+      diferentes grupos de usuarios </STRONG></FONT></SPAN></TD></TR>
+  <TR>
+    <TD class=letratexto colSpan=2><SPAN class=Estilo1><FONT face=Tahoma 
+      size=1><STRONG><IMG height=6 alt="soluciones de ecommerce" 
+      src="../img/ecommerce.gif" width=11>Incorporación de diferentes precios 
+      para diferentes grupos o niveles de usuarios.</STRONG></FONT></SPAN></TD></TR>
+  <TR>
+    <TD class=letratexto colSpan=2><SPAN class=Estilo1><FONT face=Tahoma><FONT 
+      size=1><STRONG><IMG height=6 alt="soluciones de ecommerce" 
+      src="../img/ecommerce.gif" width=11>Sistema de carro de compras on line 
+      con Pago Fácil, Rapipago y Tarjetas de 
+      Crédito</STRONG></FONT></FONT></SPAN></TD></TR>
+  <TR>
+    <TD class=letratexto colSpan=2><SPAN class=Estilo1><FONT face=Tahoma 
+      size=1><STRONG><IMG height=6 alt="soluciones de ecommerce" 
+      src="../img/ecommerce.gif" width=11>Manejo de opciones de productos, 
+      talle, color etc.</STRONG></FONT></SPAN></TD></TR>
+  <TR>
+    <TD class=letratexto colSpan=2><SPAN class=Estilo1><FONT face=Tahoma 
+      size=1><STRONG><IMG height=6 alt="soluciones de ecommerce" 
+      src="../img/ecommerce.gif" width=11>Administración de descuentos en rubros 
+      específicos</STRONG></FONT></SPAN></TD></TR>
+  <TR>
+    <TD class=letratexto colSpan=2><SPAN class=Estilo1><FONT face=Tahoma><FONT 
+      size=1><STRONG><IMG height=6 alt="soluciones de ecommerce" 
+      src="../img/ecommerce.gif" width=11>Sistema de ajuste de 
+      precios</STRONG></FONT></FONT></SPAN></TD></TR>
+  <TR>
+    <TD class=letratexto colSpan=2><SPAN class=Estilo1><FONT face=Tahoma><FONT 
+      size=1><STRONG><IMG height=6 alt="soluciones de ecommerce" 
+      src="../img/ecommerce.gif" width=11>Impresión de cupón de 
+      descuentos</STRONG></FONT></FONT></SPAN></TD></TR>
+  <TR>
+    <TD class=letratexto colSpan=2><SPAN class=Estilo1><FONT face=Tahoma 
+      size=1><STRONG><IMG height=6 alt="soluciones de ecommerce" 
+      src="../img/ecommerce.gif" width=11>Importador de 
+      productos</STRONG></FONT></SPAN></TD></TR>
+  <TR>
+    <TD class=letratexto colSpan=2><SPAN class=Estilo1><FONT face=Tahoma 
+      size=1><STRONG><IMG height=6 alt="soluciones de ecommerce" 
+      src="../img/ecommerce.gif" width=11>Personalización de campos adicionales 
+      para productos</STRONG></FONT></SPAN></TD></TR>
+  <TR>
+    <TD class=letratexto colSpan=2><SPAN class=Estilo1><FONT face=Tahoma><FONT 
+      size=1><STRONG><IMG height=6 alt="soluciones de ecommerce" 
+      src="../img/ecommerce.gif" width=11>Posibilita la venta en 
+      cuotas</STRONG></FONT></FONT></SPAN></TD></TR>
+  <TR>
+    <TD class=letratexto colSpan=2><SPAN class=Estilo1><FONT face=Tahoma 
+      size=1><STRONG><IMG height=6 alt="soluciones de ecommerce" 
+      src="../img/ecommerce.gif" width=11>Incorpora un sector de novedades de 
+      productos</STRONG></FONT></SPAN></TD></TR>
+  <TR>
+    <TD class=letratexto colSpan=2><SPAN class=Estilo1><FONT face=Tahoma 
+      size=1><STRONG><IMG height=6 alt="soluciones de ecommerce" 
+      src="../img/ecommerce.gif" width=11>Seguridad SSL en sus ventas o 
+      cobranzas (transacción con medios de pagos 
+    seguro)</STRONG></FONT></SPAN></TD></TR>
+  <TR>
+    <TD class=letratexto colSpan=2><SPAN class=Estilo1><FONT face=Tahoma><FONT 
+      size=1><STRONG><IMG height=6 alt="soluciones de ecommerce" 
+      src="../img/ecommerce.gif" width=11>Incorpora un sector de 
+      ofertas</STRONG></FONT></FONT></SPAN></TD></TR>
+  <TR>
+    <TD class=letratexto colSpan=2><SPAN class=Estilo1><FONT face=Tahoma><FONT 
+      size=1><STRONG><IMG height=6 alt="soluciones de ecommerce" 
+      src="../img/ecommerce.gif" width=11>Personalización de formatos de bloques 
+      de 
+productos</STRONG></FONT></FONT></SPAN></TD></TR></TABLE></P></FONT></P></TD>
+  <TR>
+    <TD align=middle background="" colSpan=3>
+      <P 
+      align=center><INPUT  type=button value=Cerrar onClick=window.close()><FONT 
+      face="Tempus Sans ITC">&nbsp;</FONT><INPUT 
+       value='1' name='aVS105' size=5 value=1 name=""><FONT face="Tempus Sans ITC"> </FONT> <INPUT   onClick='compra();return false;' type=button value=Compra></FORM></P></TD></TR></TBODY></TABLE></CENTER>
+<P align=center><FONT face="Tempus Sans ITC" size=1><FONT face="Arial Narrow">Copyright (c) 2006 Software-Shop. 
+All rights reserved.</FONT>&nbsp;</FONT></P>
+</BODY></form>

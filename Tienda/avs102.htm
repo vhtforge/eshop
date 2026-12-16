@@ -1,0 +1,117 @@
+<html>    
+ <head>    
+ <META content="text/html; charset=iso-8859-1" http-equiv=Content-Type>        
+  <title>Pantalla Detalle Artículo        
+  </title>
+<script>
+function compra()
+{
+AVS102(document.forms['jVS102'].aVS102.value,document.forms[0].name,document.forms["jVS102"].subtotal.value);
+}
+function AVS102(cantidad,formulario,subtotal){
+if (cantidad<=0)
+{
+    alert("NÚMERO ARTÍCULOS>0");
+}
+else
+{
+precio_opciones(formulario);
+window.opener.parent.frames['cesta'].cesta(2,opciones,cantidad,formulario,subtotal);
+window.close();
+}
+};
+</script>
+
+
+<script src='fx2offline1.js'></script>    
+ </head>    
+ <BODY text=#000000 vLink=#000080 aLink=#000080 link=#000080 bgColor=#ffffff onLoad=carga_opciones()><form name='jVS102'>
+<input type=hidden name=subtotal value=0>
+<CENTER><FONT face="Tempus Sans ITC" size=+0><B>Detalles Art.&nbsp;InterIberica 
+</B></FONT></CENTER>
+<CENTER>
+<TABLE cellSpacing=2 cellPadding=4 width="85%" border=0>
+  <TBODY>
+  <TR>
+    <TH background="" colSpan=3><FONT 
+      face="Tempus Sans ITC"></FONT></TH></TR>
+  <TR>
+    <TD background="" rowSpan=2>
+      <CENTER><FONT face="Tempus Sans ITC" size=+0>VS102<BR></FONT><TEXTAREA id=cuenta style="BORDER-TOP-WIDTH: 0px; BORDER-LEFT-WIDTH: 0px; FONT-SIZE: 12px; BORDER-BOTTOM-WIDTH: 0px; OVERFLOW: auto; WIDTH: 241px; COLOR: #000000; HEIGHT: 136px; BORDER-RIGHT-WIDTH: 0px; font-face: Courier New" name=cuenta rows=5 readOnly cols=22></textarea><FONT face="Tempus Sans ITC"> </FONT> </CENTER></TD></TR>
+  <TR>
+    <TD width=100 background="" colSpan=2>
+      <CENTER><FONT face="Tempus Sans ITC"><IMG  style=" 154px;  152px" height=94 alt='InterIberica' src='img/interiberica.gif' width =90 > 
+      </FONT> 
+      </CENTER></TD></TR>
+  <TR>
+    <TD width="100%" background="" colSpan=3>
+      <P align=center><FONT 
+      face="Tempus Sans ITC"><LI><FONT face=Tahoma><FONT size=1>Administracion / Funcionalidad backend 
+</FONT></FONT>
+<UL>
+  <LI><FONT face=Tahoma size=1>Sin límite de categorías y productos </FONT>
+  <UL>
+    <LI><FONT face=Tahoma size=1>Estructura Productos-por-Categorías </FONT>
+    <LI><FONT face=Tahoma size=1>Estructura Categorías-por-Productos 
+  </FONT></LI></UL>
+  <LI><FONT face=Tahoma size=1>Añadir/Editar/Eliminar categorías, productos, 
+  fabricantes, clientes y comentarios </FONT>
+  <LI><FONT face=Tahoma size=1>Soporte para productos tangibles (enviables) y 
+  virtuales (descargables) </FONT>
+  <LI><FONT face=Tahoma size=1>Área de administración segura mediante usuario y 
+  contraseña facilitados. Posibilidad de definir diferentes usuarios. </FONT>
+  <LI><FONT face=Tahoma size=1>Contactar directamente con los clientes por email 
+  o boletines </FONT>
+  <LI><FONT face=Tahoma size=1>Copie la Base de datos y restáurela fácilmente 
+  </FONT>
+  <LI><FONT face=Tahoma size=1>Imprima facturas y listas de albaranes desde la 
+  pantalla de pedidos </FONT>
+  <LI><FONT face=Tahoma size=1>Estadisticas para productos y clientes </FONT>
+  <LI><FONT face=Tahoma size=1>Soporta diferentes divisas. </FONT>
+  <UL>
+    <LI><FONT face=Tahoma size=1>Indices de conversion de divisas actualizados 
+    automáticamente (Opcional) </FONT></LI></UL>
+  <LI><FONT face=Tahoma size=1>Paginas de resultados configurable desde el panel 
+  de control, con detalles como que datos mostrar, en qué orden,.. </FONT>
+  <LI><FONT face=Tahoma size=1>Soporte para banners publicitarios estáticos y 
+  dinámicos con estadisticas completas de visualizaciones, clic, ... </FONT>
+  <LI><FONT face=Tahoma size=1>Se lo adaptamos y personalizamos, tanto el diseño 
+  como los requisitos, si no aparece aquí lo que necesita se lo programamos. 
+  </FONT></LI></UL>
+<LI><FONT face=Tahoma><FONT size=1>Clientes / Funcionalidad frontend 
+</FONT></FONT>
+<UL>
+  <LI><FONT face=Tahoma size=1>Todos los pedidos son almacenados en la base de 
+  datos para una rápida y eficiente revisión. </FONT>
+  <LI><FONT face=Tahoma size=1>Los clientes puede ver su historial de pedidos y 
+  el estado de todos ellos (en proceso, enviado, ...). </FONT>
+  <LI><FONT face=Tahoma size=1>Los clientes pueden mantener en su cuenta </FONT>
+  <UL>
+    <LI><FONT face=Tahoma size=1>Libreta de direcciones para envío a múltiples 
+    destinos </FONT></LI></UL>
+  <LI><FONT face=Tahoma size=1>Carrito de compra para usuarios no registrados y 
+  carrito especial para clientes registrados que guarda permanentemente su 
+  contenido, aunque este abandone la web. </FONT>
+  <LI><FONT face=Tahoma size=1>Herramienta de búsqueda rápida y amigable, con 
+  opciones adicionales para búsquedas avanzadas. </FONT>
+  <LI><FONT face=Tahoma size=1>Admisión de comentarios en productos, para una 
+  experiencia interactiva entre clientes y vendedor (opcional) </FONT>
+  <LI><FONT face=Tahoma size=1>Transacciones seguras con cifrado SSL (opcional) 
+  </FONT>
+  <LI><FONT face=Tahoma size=1>El numero total de productos de cada categoría se 
+  puede mostrar u ocultar. </FONT>
+  <LI><FONT face=Tahoma size=1>Lista de productos más vendidos global y 
+  personalizada por categorías. </FONT>
+  <LI><FONT face=Tahoma size=1>Cuando un usuario visualiza un producto muestra 
+  otros productos similares que han comprado otros clientes. </FONT>
+  <LI><FONT face=Tahoma size=1>Navegación intuitiva por categorías.</FONT> 
+</LI></UL></LI></FONT></P></TD>
+  <TR>
+    <TD align=middle background="" colSpan=3>
+      <P 
+      align=center><INPUT  type=button value=Cerrar onClick=window.close()><FONT 
+      face="Tempus Sans ITC">&nbsp;</FONT><INPUT 
+       value='1' name='aVS102' size=5 value=1 name=""><FONT face="Tempus Sans ITC"> </FONT> <INPUT   onClick='compra();return false;' type=button value=Compra></FORM></P></TD></TR></TBODY></TABLE></CENTER>
+<P align=center><FONT face="Tempus Sans ITC" size=1><FONT face="Arial Narrow">Copyright (c) 2006 Software-Shop. 
+All rights reserved.</FONT>&nbsp;</FONT></P>
+</BODY></form>

@@ -1,0 +1,92 @@
+<html>    
+ <head>    
+ <META content="text/html; charset=iso-8859-1" http-equiv=Content-Type>        
+  <title>Pantalla Detalle Artículo
+  </title>
+<script>
+function compra()
+{
+AVS004(document.forms['jVS004'].aVS004.value,document.forms[0].name,document.forms["jVS004"].subtotal.value);
+}
+function AVS004(cantidad,formulario,subtotal){
+if (cantidad<=0)
+{
+    alert("NÚMERO ARTÍCULOS>0");
+}
+else
+{
+precio_opciones(formulario);
+window.opener.parent.frames['cesta'].cesta(9,opciones,cantidad,formulario,subtotal);
+window.close();
+}
+};
+</script>
+
+
+<script src='fx1online1.js'></script>    
+ </head>    
+ <BODY text=#000000 vLink=#000080 aLink=#000080 link=#000080 bgColor=#ffffff onLoad=carga_opciones()><form name='jVS004'>
+<input type=hidden name=subtotal value=0>
+<CENTER><FONT face="Tempus Sans ITC" size=+0><B>Detalles Art.&nbsp;ShopFactory 
+</B></FONT></CENTER>
+<CENTER>
+<TABLE cellSpacing=2 cellPadding=4 width="85%" border=0>
+  <TBODY>
+  <TR>
+    <TH background="" colSpan=3><FONT 
+      face="Tempus Sans ITC"></FONT></TH></TR>
+  <TR>
+    <TD background="" rowSpan=2>
+      <CENTER><FONT face="Tempus Sans ITC" size=+0>VS004<BR></FONT><TEXTAREA id=cuenta style="BORDER-TOP-WIDTH: 0px; BORDER-LEFT-WIDTH: 0px; FONT-SIZE: 12px; BORDER-BOTTOM-WIDTH: 0px; OVERFLOW: auto; WIDTH: 241px; COLOR: #000000; HEIGHT: 136px; BORDER-RIGHT-WIDTH: 0px; font-face: Courier New" name=cuenta rows=5 readOnly cols=22></textarea><FONT face="Tempus Sans ITC"> </FONT> </CENTER></TD></TR>
+  <TR>
+    <TD width=100 background="" colSpan=2>
+      <CENTER>
+        <p><FONT face="Tempus Sans ITC">ShopFactory 
+          </FONT>        </p>
+        <p><img src="img/shopfactory.jpg" width="90" height="125"> </p>
+      </CENTER></TD></TR>
+  <TR>
+    <TD width="100%" background="" colSpan=3><FONT 
+      face="Tempus Sans ITC">
+      <P><SPAN class="GC12 ProductDescription" 
+id=ProductDescription-P212 sf:object="ProductDescription"><FONT face=Tahoma 
+size=1> </FONT></P>
+<P><FONT face=Tahoma size=1>Multi award winning ShopFactory Professional has 
+been designed to make shop building as easy as possible - there are no 
+programming skills required. Virtually anything can be achieved with point and 
+click commands and powerful yet easy to use Wizards.</FONT></P>
+<P><FONT face=Tahoma size=1>Websites will run on any server - without any 
+installation requirements. <BR><BR>No wonder ShopFactory has been winning awards 
+all around the world.<BR><BR>A large number of professionally designed Shop 
+Themes make sure your shop will compete with the best on the Net to give you a 
+head start in the E-commerce race. <BR><BR>ShopFactory quickly allows you to 
+build multi department stores which make navigation for your customers easy, 
+allowing them to browse through your departments or to use the powerful search 
+function to locate a specific product.<BR><BR>When creating your shop you can 
+select the navigation method you would like to use. <BR><BR>Just point and click 
+to add pages, sub sub pages, products, paragraphs and multimedia links, to 
+customize the look of your shop front or to add many of the other features 
+required for a professional retail outlet, such as product weight, unlimited 
+options and choices and more. <BR><BR>Easily adjustable shop templates allow you 
+to select and modify the look of your shop with point and click ease - so you 
+can always be sure your shop looks its best. <BR><BR>Of course you can also 
+easily define unlimited tax and shipping regions to allow the shop to 
+automatically calculate tax and shipping costs for your customers or use the 
+integrated UPS shipping calculator access (US only). <BR><BR>Sophisticated 
+discount structures allow just about any discount method you may need. 
+<BR><BR>Before publishing your shop, you can preview and test every single 
+function of your shop on your local computer. You can even send and receive test 
+orders with the default payment system. <BR><BR>The integrated publishing tool 
+then makes it easy to publish your shop on the Internet. <BR><BR>ShopFactory 
+comes with SalesManager and ImportWizard, to help you take care of your orders 
+and to let you quickly import products from an existing database.</FONT> 
+</P></SPAN></FONT></P></TD>
+  <TR>
+    <TD align=middle background="" colSpan=3>
+      <P 
+      align=center><INPUT  type=button value=Cerrar onClick=window.close()><FONT 
+      face="Tempus Sans ITC">&nbsp;</FONT><INPUT 
+       value='1' name='aVS004' size=5 value=1 name=""><FONT face="Tempus Sans ITC"> </FONT> <INPUT   onClick='compra();return false;' type=button value=Compra></FORM></P></TD></TR></TBODY></TABLE></CENTER>
+<P align=center><FONT face="Tempus Sans ITC" size=1><FONT face="Arial Narrow">Copyright (c) 2006 Software-Shop. 
+All rights reserved.</FONT>&nbsp;</FONT></P>
+</BODY></form>

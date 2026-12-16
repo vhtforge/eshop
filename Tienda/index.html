@@ -1,0 +1,32 @@
+<html><head>
+<!---
+Make with AB-Shop version 3.0 Demo
+Date: 11/25/2006
+http://www.ab-shop.com 
+
+--->
+<meta name='description' content=''>
+<meta name='keywords' content=''>
+<meta name='Title' content='SOFTWARE-SHOP'> 
+<meta name='ROBOTS' content='ALL'>
+<title>SOFTWARE-SHOP</title><head>
+<script>
+var cadena=window.location.href;
+var pos=cadena.indexOf("?afiliado=");
+if (pos!=-1)
+{
+    var distrib=cadena.substr(pos+10,cadena.length);
+    var cookie_distribuidor = new Object();
+    cookie_distribuidor = '' + '\n' ;
+    cookie_distribuidor = distrib + '\n';
+    document.cookie = 'distribuidor=' + escape(cookie_distribuidor);
+}
+</script>
+<frameset  rows='12%,*'  framespacing='0' frameborder='0'  border=0>
+<frame name='cesta' src='opciones.htm' marginwidth='0' marginheight='0' scrolling='auto' frameborder='no'>
+<frameset  cols='*,18%'  framespacing='0' frameborder='0'  border=0>
+<frame name='pantalla' src='main.htm' marginwidth='0' marginheight='0' scrolling='auto' frameborder='no'>
+<frame name='menu' src='menu.htm' marginwidth='0' marginheight='10' scrolling='auto' frameborder='no'>
+</frameset>
+</frameset>
+</html>

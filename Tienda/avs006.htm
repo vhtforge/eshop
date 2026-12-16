@@ -1,0 +1,135 @@
+<html>    
+ <head>    
+ <META content="text/html; charset=iso-8859-1" http-equiv=Content-Type>        
+  <title>Pantalla Detalle Artículo        
+  </title>
+<script>
+function compra()
+{
+AVS006(document.forms['jVS006'].aVS006.value,document.forms[0].name,document.forms["jVS006"].subtotal.value);
+}
+function AVS006(cantidad,formulario,subtotal){
+if (cantidad<=0)
+{
+    alert("NÚMERO ARTÍCULOS>0");
+}
+else
+{
+precio_opciones(formulario);
+window.opener.parent.frames['cesta'].cesta(11,opciones,cantidad,formulario,subtotal);
+window.close();
+}
+};
+</script>
+
+
+<script src='fx1online2.js'></script>    
+ </head>    
+ <BODY text=#000000 vLink=#000080 aLink=#000080 link=#000080 bgColor=#ffffff onLoad=carga_opciones()><form name='jVS006'>
+<input type=hidden name=subtotal value=0>
+<CENTER><FONT face="Tempus Sans ITC" size=+0><B>Detalles Art.&nbsp;Shop On-line 
+</B></FONT></CENTER>
+<CENTER>
+<TABLE cellSpacing=2 cellPadding=4 width="85%" border=0>
+  <TBODY>
+  <TR>
+    <TH background="" colSpan=3><FONT 
+      face="Tempus Sans ITC"></FONT></TH></TR>
+  <TR>
+    <TD background="" rowSpan=2>
+      <CENTER><FONT face="Tempus Sans ITC" size=+0>VS006<BR></FONT><TEXTAREA id=cuenta style="BORDER-TOP-WIDTH: 0px; BORDER-LEFT-WIDTH: 0px; FONT-SIZE: 12px; BORDER-BOTTOM-WIDTH: 0px; OVERFLOW: auto; WIDTH: 241px; COLOR: #000000; HEIGHT: 136px; BORDER-RIGHT-WIDTH: 0px; font-face: Courier New" name=cuenta rows=5 readOnly cols=22></textarea><FONT face="Tempus Sans ITC"> </FONT> </CENTER></TD></TR>
+  <TR>
+    <TD width=100 background="" colSpan=2>
+      <CENTER><FONT face="Tempus Sans ITC"><IMG  style=" 154px;  152px" height=102 alt='Shop On-line' src='img/shoponline.gif' width =80 > 
+      </FONT> 
+      </CENTER></TD></TR>
+  <TR>
+    <TD width="100%" background="" colSpan=3>
+      <P align=center><FONT 
+      face="Tempus Sans ITC"><P><STRONG><U><FONT face=Tahoma size=1>Características más 
+destacadas de Shop On-line<BR></FONT></U></STRONG></P>
+<UL class=lista_rojo>
+  <LI><FONT face=Tahoma size=1>Publicación automática del catálogo de productos 
+  en el portal y guía de compras Mercamania.es <FONT 
+  color=#ffffff><B>NUEVO</B></FONT> </FONT>
+  <LI><FONT face=Tahoma size=1>Posibilidad de añadir campos adicionales a la 
+  ficha del artículo para la recogida de datos en el momento de su compra <FONT 
+  color=#ffffff><B>NUEVO</B></FONT> </FONT>
+  <LI><FONT face=Tahoma size=1>Actualización automática del catálogo de 
+  productos mediante fichero XML <FONT color=#ffffff><B>NUEVO</B></FONT> </FONT>
+  <LI><FONT face=Tahoma size=1>Diferentes tasas de IVA aplicables a los 
+  artículos </FONT>
+  <LI><FONT face=Tahoma size=1>Opción de modo de acceso a la tienda sólo para 
+  clientes registrados </FONT>
+  <LI><FONT face=Tahoma size=1>Diseñador de etiquetas de envío personalizadas 
+  </FONT>
+  <LI><FONT face=Tahoma size=1>Editor de estilos que permite la personalización 
+  de la tienda </FONT>
+  <LI><FONT face=Tahoma size=1>Nueva funcionalidad que permite la venta de 
+  archivos mediante descarga </FONT>
+  <LI><FONT face=Tahoma size=1>Posibilidad de añadir regalos o promociones del 
+  tipo 2x1 por la compra de determinados productos </FONT>
+  <LI><FONT face=Tahoma size=1>Herramienta para actualizar en bloque el catálogo 
+  de productos desde un fichero en formato de texto </FONT>
+  <LI><FONT face=Tahoma size=1>Back-up automatizado en servidor por acceso del 
+  administrador (3 copias) </FONT>
+  <LI><FONT face=Tahoma size=1>Diversos formatos de fichas de producto 
+  seleccionables por el administrador </FONT>
+  <LI><FONT face=Tahoma size=1>Modo tienda Abierta o Cerrada </FONT>
+  <LI><FONT face=Tahoma size=1>Generador de ficheros que le permite mostrar sus 
+  productos en Kelkoo </FONT>
+  <LI><FONT face=Tahoma size=1>Editor de imágenes propio <I>(única tienda con 
+  esta utilidad incorporada)</I> </FONT>
+  <LI><FONT face=Tahoma size=1>Asignación de multiples categorías a un mismo 
+  artículo </FONT>
+  <LI><FONT face=Tahoma size=1>Multi-tarifa (según cliente se muestra y aplica 
+  la tarifa correspondiente) </FONT>
+  <LI><FONT face=Tahoma size=1>Administrable 100% sin necesidad de conocimientos 
+  de informática </FONT>
+  <LI><FONT face=Tahoma size=1>Creación ilimitada de categorías y niveles de 
+  subcategorías </FONT>
+  <LI><FONT face=Tahoma size=1>Creación ilimitada de artículos </FONT>
+  <LI><FONT face=Tahoma size=1>Creación de artículos con multiples combinaciones 
+  (talla, color, etc.) </FONT>
+  <LI><FONT face=Tahoma size=1>Comparativa de artículos </FONT>
+  <LI><FONT face=Tahoma size=1>Envío de e-mailings o boletines a clientes y 
+  usuarios registrados </FONT>
+  <LI><FONT face=Tahoma size=1>Comentarios de clientes sobre artículos </FONT>
+  <LI><FONT face=Tahoma size=1>Creación de listas de artículos en Oferta, 
+  Recomendados, Novedades y Más Vendidos </FONT>
+  <LI><FONT face=Tahoma size=1>Configuración a medida de tarifas de envío por 
+  destino, modalidad y peso. </FONT>
+  <LI><FONT face=Tahoma size=1>Formas de pago opcionales por destino. </FONT>
+  <LI><FONT face=Tahoma size=1>Posibilidad de asignar cargos extras según formas 
+  de pago. </FONT>
+  <LI><FONT face=Tahoma size=1>Contenidos web (noticias, artículos, etc.) con 
+  enlaces a ficha de producto o web </FONT>
+  <LI><FONT face=Tahoma size=1>Zona exclusiva para clientes con acceso a su 
+  ficha personal e histórico de compras </FONT>
+  <LI><FONT face=Tahoma size=1>Repetición por parte del cliente de pedidos 
+  anteriores </FONT>
+  <LI><FONT face=Tahoma size=1>Preparada para incorporar pago seguro con tarjeta 
+  de crédito de cualquier entidad </FONT>
+  <LI><FONT face=Tahoma size=1>Multi-idioma (español, inglés, francés, alemán, 
+  etc.) opcional </FONT>
+  <LI><FONT face=Tahoma size=1>Posibilidad de gestionar afiliados que vendan sus 
+  productos </FONT>
+  <LI><FONT face=Tahoma size=1>Sistema de incentivo por compras según productos 
+  </FONT>
+  <LI><FONT face=Tahoma size=1>Creación de informes en formato PDF </FONT>
+  <LI><FONT face=Tahoma size=1>Gestión automática de comunicaciones con los 
+  clientes </FONT>
+  <LI><FONT face=Tahoma size=1>Adaptable a cualquier necesidad de su negocio 
+  previo análisis </FONT>
+  <LI><FONT face=Tahoma size=1>Optimizada para una carga rápida y fiable </FONT>
+  <LI><FONT face=Tahoma size=1>Operativa 24 horas al día 365 días al año</FONT> 
+  </LI></UL></FONT></P></TD>
+  <TR>
+    <TD align=middle background="" colSpan=3>
+      <P 
+      align=center><INPUT  type=button value=Cerrar onClick=window.close()><FONT 
+      face="Tempus Sans ITC">&nbsp;</FONT><INPUT 
+       value='1' name='aVS006' size=5 value=1 name=""><FONT face="Tempus Sans ITC"> </FONT> <INPUT   onClick='compra();return false;' type=button value=Compra></FORM></P></TD></TR></TBODY></TABLE></CENTER>
+<P align=center><FONT face="Tempus Sans ITC" size=1><FONT face="Arial Narrow">Copyright (c) 2006 Software-Shop. 
+All rights reserved.</FONT>&nbsp;</FONT></P>
+</BODY></form>

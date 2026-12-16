@@ -1,0 +1,151 @@
+<!---
+Make with AB-Shop version 3.0 Demo
+Date: 11/25/2006
+http://www.ab-shop.com 
+
+--->
+
+<html>
+ <head>
+ <META content="text/html; charset=iso-8859-1" http-equiv=Content-Type>
+  <title>Cash</title><script src='caja.js'></script>
+ </head>
+ <BODY text=#000000 vLink=#000080 aLink=#000080 link=#000080 bgColor=#ffffff Onload=recoger_pedido()>
+
+<font face="Tempus Sans ITC">
+<form action='cgi_abshop.asp' method='post' >
+<input type=hidden name=idioma value='1000'>
+
+<input type=hidden name='pedido' value=''>
+<input type=hidden name='ped' value=''>
+<input type=hidden name='tablaphp'>
+<input type=hidden name='distri_cook'>
+
+<P align=center><font face="Tempus Sans ITC"><B><FONT size=+0>Confirmar compra</FONT> 
+</B></font></P>
+</font>
+<FONT face="Tempus Sans ITC"><HR>
+<font face="Tempus Sans ITC">
+<script>
+tabla();
+document.write (cadena);
+</script>
+</font>
+<HR>
+</FONT>
+
+<TABLE width="74%" border=0 align="center" cellPadding=4 cellSpacing=2 id=tabla_facturacion>
+  <TBODY>
+  <TR>
+    <TD id=celda_header align=middle width="100%" bgColor=#1086ef 
+      colSpan=2><FONT face="Tempus Sans ITC" color=#000e00 size=3 
+     >Datos env o</FONT></TD></TR>
+  <TR>
+    <TD id=celda_maestro noWrap width="1%"><FONT face="Tempus Sans ITC" color=#000e00 size=3 
+     >Nombre y Apellidos :</FONT></TD>
+    <TD id=celda_detalle><font face="Tempus Sans ITC">
+      <input type=text  name='nombreyapellidos0201' maxlength=100 size=30 >
+    </font></TD></TR>
+  <TR>
+    <TD id=celda_maestro noWrap width="1%"><FONT face="Tempus Sans ITC" color=#000e00 size=3 
+     >Direcci n de Env o :</FONT></TD>
+    <TD id=celda_detalle><font face="Tempus Sans ITC">
+      <input type=text  name='direcciondeenvio0202' maxlength=100 size=30 >
+    </font></TD></TR>
+  <TR>
+    <TD id=celda_maestro noWrap width="1%"><FONT face="Tempus Sans ITC" color=#000e00 size=3 
+     >Telefono :</FONT></TD>
+    <TD id=celda_detalle><font face="Tempus Sans ITC">
+      <input type=text  name='telefono0203' maxlength=10 size=30 value='' >
+ </font></TD></TR></TBODY></TABLE>
+<font face="Tempus Sans ITC"></FONT>
+<HR id=hr_separador>
+</font>
+
+<TABLE width="74%" border=0 align="center" cellPadding=4 cellSpacing=2 id=tabla_formas_envio>
+  <TBODY>
+  <TR>
+    <TD id=celda_header align=middle bgColor=#1086ef colSpan=2><FONT face="Tempus Sans ITC" color=#000e00 
+     size=3>Formas de env o</FONT></TD></TR>
+  <TR>
+    <TD id=celda_maestro><FONT 
+      face="Tempus Sans ITC">
+      <input checked type='Radio' name='envio' value='Correo'>
+ 
+      <FONT color=#000e00 size=3 
+     >Correo</FONT></FONT></TD>
+    <TD id=celda_detalle>&nbsp;    </TD></TR>
+  <TR>
+    <TD id=celda_maestro><FONT 
+      face="Tempus Sans ITC">
+      <input type='Radio' name='envio' value='Mensajer a'>
+      <FONT color=#000e00 size=3 
+     >Mensajer a</FONT></FONT></TD>
+ <TD id=celda_detalle>&nbsp;    </TD></TR></TBODY></TABLE>
+<FONT 
+face="Tempus Sans ITC"><HR id=hr_separador>
+</FONT>
+
+<TABLE width="74%" border=0 align="center" cellPadding=4 cellSpacing=2 id=tabla_totales>
+  <TBODY>
+  <TR>
+    <TD id=celda_header align=middle bgColor=#1086ef colSpan=2><FONT face="Tempus Sans ITC" color=#000e00 
+     size=3>Totales</FONT></TD></TR>
+  <TR>
+    <TD id=celda_maestro width="50%"><FONT face="Tempus Sans ITC" color=#000e00 
+     size=3 
+     >Total importe art culos</FONT></TD>
+    <TD id=celda_detalle align=right><FONT color=#000e00 size=3 face="Tempus Sans ITC" 
+      >
+      <INPUT id=total_articulos onfocus=blur() align=right size=15 
+      value=0 name=total_articulos>
+&nbsp;$ </FONT></TD></TR>
+  <TR>
+    <TD id=celda_maestro><FONT 
+      face="Tempus Sans ITC"><FONT color=#000e00 size=3 
+     >Total</FONT> </FONT>    </TD>
+    <TD id=celda_detalle noWrap align=right><FONT color=#000e00 size=3 face="Tempus Sans ITC" 
+      >
+      <INPUT  onfocus=blur() size=15 value=0 
+      name=total_final>
+&nbsp;$ </FONT></TD></TR></TBODY></TABLE>
+<FONT 
+face="Tempus Sans ITC"><HR id=hr_separador>
+</FONT>
+
+<TABLE width="74%" border=0 align="center" cellPadding=4 id=tabla_formas_de_pago>
+  <TBODY>
+  <TR>
+    <TD id=celda_header align=middle bgColor=#1086ef colSpan=3><FONT face="Tempus Sans ITC" color=#000e00 
+     size=3>Formas de pago</FONT></TD></TR>
+  <TR>
+    <TD id=celda_maestro><FONT 
+      face="Tempus Sans ITC">
+      <input type=Radio name=forma_pago value='Transferencia' checked>
+ 
+      <FONT color=#000e00 size=3 >&nbsp; Transferencia</FONT></FONT></TD>
+    <TD id=celda_detalle colSpan=2><FONT face="Tempus Sans ITC" color=#000e00 size=3 
+     >Forma de pago por transferencia</FONT></TD></TR>
+  <TR>
+    <TD id=celda_maestro><FONT 
+      face="Tempus Sans ITC">
+      <input type=Radio name=forma_pago value='Authorized.Net'>
+ 
+      <FONT color=#000e00 size=3 >&nbsp; Authorized.Net</FONT></FONT></TD>
+ <TD id=celda_detalle colSpan=2>&nbsp;</TD></TR></TBODY></TABLE>
+<FONT 
+face="Tempus Sans ITC"><HR id=hr_separador>
+</FONT>
+
+<P align=center><font face="Tempus Sans ITC">
+  <INPUT  type=button value=Confirmar name=Enviar onClick='EnviarForm ();return true'> 
+  </font> 
+  <font face="Tempus Sans ITC">
+  <INPUT  type=button value=Salir name=Salir onClick='window.top.location.href = "index.html";'> 
+ </font> </P>
+<P align=center><FONT face="Tempus Sans ITC" size=1>Copyright (c) 2006 Software-Shop. 
+All rights reserved.    
+  <BR>
+</FONT></P>
+ </BODY></HTML>
+

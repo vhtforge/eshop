@@ -1,0 +1,64 @@
+<html>
+ <head>
+ <META content="text/html; charset=iso-8859-1" http-equiv=Content-Type>
+  <title>Basket</title><script>
+function vamos()
+{
+    while (parent.frames['cesta'].loaded_it_yet!=1) {
+        parent.frames ['pantalla'].location.href = "main.htm"
+        return false;
+    }
+    parent.frames['cesta'].crear_cesta('si');
+    parent.frames['cesta'].botones();
+}
+</script>
+
+ </head>
+ <BODY text=#000000 vLink=#000080 aLink=#000080 link=#000080 bgColor=#ffffff><form>
+<P align=center><FONT color=#000000 size=2 ><B><FONT 
+size=3 face="Tempus Sans ITC"></FONT></B></FONT>&nbsp;</P>
+<P align=center><FONT color=#000000 size=2 ><B><FONT face="Tempus Sans ITC"><FONT 
+size=3>Artículos seleccionados</FONT> 
+</FONT> </B></FONT></P>
+<TABLE cellSpacing=1 cellPadding=1 width="75%" align=center background="" 
+border=0>
+  <TBODY>
+  <TR>
+    <TD>
+      <TABLE id=tabla_carrito cellSpacing=2 cellPadding=4 width="85%" 
+      align=center border=0>
+        <TBODY>
+        <TR>
+          <TD noWrap align=middle width="1%" background="" 
+            bgColor=#1086ef><FONT color=#ffffff size=2 
+            ><FONT face="Tempus Sans ITC"><STRONG>Unid.</STRONG> </FONT> </FONT></TD>
+          <TD noWrap width="1%" bgColor=#1086ef><FONT color=#ffffff 
+            size=2 ><FONT 
+            face="Tempus Sans ITC"><STRONG>Referencia</STRONG> </FONT> </FONT></TD>
+          <TD noWrap align=middle width="1%" background="" 
+            bgColor=#1086ef><FONT color=#ffffff size=2 
+            ><FONT face="Tempus Sans ITC"><STRONG>Precio Artículo</STRONG> </FONT> </FONT></TD>
+          <TD noWrap align=middle width="10%" bgColor=#1086ef><FONT 
+            face="Tempus Sans 
+            &#13;&#10; &#13;&#10; &#13;&#10; 
+            ITC" 
+            color=#ffffff size=2><STRONG>Artículo</STRONG></FONT></TD>
+          <TD noWrap align=middle width="1%" bgColor=#1086ef><FONT 
+            color=#ffffff size=2 
+           ><FONT face="Tempus Sans ITC"><STRONG>Importe</STRONG> </FONT> 
+            </FONT></TD>
+          <TD noWrap align=middle width="1%" bgColor=#1086ef><FONT 
+            face="Tempus Sans ITC" color=#ffffff size=2 
+           ><STRONG>Total 
+          </STRONG></FONT></TD>
+          <TD noWrap align=middle width="1%" background="" 
+            bgColor=#1086ef><FONT color=#ffffff size=2 
+            ><FONT face="Tempus Sans ITC"><STRONG>Borrar</STRONG> </FONT> </FONT></TD></TR>
+        <TR>
+          <TD colSpan=7><FONT face="Tempus Sans ITC"><script>
+vamos();
+</script>
+</td></tr></table>
+</form></body>
+</html>
+

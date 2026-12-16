@@ -1,0 +1,117 @@
+<html>    
+ <head>    
+ <META content="text/html; charset=iso-8859-1" http-equiv=Content-Type>        
+  <title>Pantalla Detalle Artículo
+  </title>
+<script>
+function compra()
+{
+AVS002(document.forms['jVS002'].aVS002.value,document.forms[0].name,document.forms["jVS002"].subtotal.value);
+}
+function AVS002(cantidad,formulario,subtotal){
+if (cantidad<=0)
+{
+    alert("NÚMERO ARTÍCULOS>0");
+}
+else
+{
+precio_opciones(formulario);
+window.opener.parent.frames['cesta'].cesta(7,opciones,cantidad,formulario,subtotal);
+window.close();
+}
+};
+</script>
+
+
+<script src='fx1online0.js'></script>    
+ </head>    
+ <BODY text=#000000 vLink=#000080 aLink=#000080 link=#000080 bgColor=#ffffff onLoad=carga_opciones()><form name='jVS002'>
+<input type=hidden name=subtotal value=0>
+<CENTER>
+  <FONT face="Tempus Sans ITC" size=+0><B>Detalles Art.&nbsp;ATHShop</B></FONT>
+</CENTER>
+<CENTER>
+<TABLE cellSpacing=2 cellPadding=4 width="85%" border=0>
+  <TBODY>
+  <TR>
+    <TH background="" colSpan=3><FONT 
+      face="Tempus Sans ITC"></FONT></TH></TR>
+  <TR>
+    <TD background="" rowSpan=2>
+      <CENTER><FONT face="Tempus Sans ITC" size=+0>VS002<BR>
+      </FONT>
+        <textarea id=cuenta style="BORDER-TOP-WIDTH: 0px; BORDER-LEFT-WIDTH: 0px; FONT-SIZE: 12px; BORDER-BOTTOM-WIDTH: 0px; OVERFLOW: auto; WIDTH: 241px; COLOR: #000000; HEIGHT: 136px; BORDER-RIGHT-WIDTH: 0px; font-face: Courier New" name=cuenta rows=5 readonly cols=22></textarea>
+        <FONT face="Tempus Sans ITC"> </FONT>
+      </CENTER></TD></TR>
+  <TR>
+    <TD width=100 background="" colSpan=2>
+      <CENTER><FONT face="Tempus Sans ITC"><IMG  style=" 154px;  152px" height=150 alt='ab-shop' src='img/athshop.jpg' width =106 > 
+      </FONT> 
+      </CENTER></TD></TR>
+  <TR>
+    <TD width="100%" background="" colSpan=3>
+      <P align=center>
+      <table cellspacing="0" cellpadding="0">
+        <tr>
+          <td valign="center" width="351" height="82"><font size="1" face="Tahoma">&#9658;Control de Novedades   y Ofertas-Liquidaciones<br />
+&#9658;Ilimitadas Categor&iacute;as y Subcategorias enlazadas (n-niveles)<br />
+&#9658;Ilimitadas Marcas y Productos<br />
+&#9658;Ilimitadas Im&aacute;genes por&nbsp;   producto<br />
+&#9658;Control de Stock y estado de Productos<br />
+&#9658;Visualizaci&oacute;n de Stock   mediante rangos de stock</font></td>
+          <td valign="center" height="82">&nbsp;</td>
+        </tr>
+        <tr>
+          <td valign="center" width="351" height="82"><font size="1" face="Tahoma">&#9658;Ocultaci&oacute;n de Precios a clientes no   registrados<br />
+&#9658;Edici&oacute;n de Fichas de Categor&iacute;as&nbsp;<br />
+&#9658;Edici&oacute;n de Fichas de Productos:   Descripciones, Detalles...<br />
+&#9658;Edici&oacute;n de Costes/PVP<br />
+&#9658;Precios por Cantidades   (ilimitados rangos) <strong>NEW</strong><br />
+&#9658;Multi-Tarifa por cada producto <strong>NEW</strong><br />
+&#9658;Control de Peso de   Productos<br />
+&#9658;Gesti&oacute;n de Im&aacute;genes</font></td>
+          <td valign="center" height="82">&nbsp;</td>
+        </tr>
+        <tr>
+          <td valign="center" width="351" height="82"><font size="1" face="Tahoma">&#9658;Introducci&oacute;n de   Enlaces Relacionados de Producto<br />
+&#9658;Introducci&oacute;n R&aacute;pida de Producto mediante   Copia<br />
+&#9658;Combinaci&oacute;n de Productos (pack,   conjunto de piezas...)<br />
+&#9658;Estimaci&oacute;n de Posibles   Descuentos<br />
+&#9658;Estimaci&oacute;n&nbsp; de Margen de Beneficios<br />
+&#9658;Referencias Manuales a   Autom&aacute;ticas (num&eacute;ricas)</font></td>
+          <td valign="center" height="82">&nbsp;</td>
+        </tr>
+        <tr>
+          <td valign="center" width="351"><font size="1" face="Tahoma">&#9658;Peticiones de   Producto<br />
+&#9658;Buscador Completo<br />
+&#9658;Versi&oacute;n Imprimible de la Ficha de   Producto<br />
+&#9658;Funci&oacute;n &quot;Enviar a un Amigo&quot; de la Ficha   completa</font></td>
+          <td valign="center"><font size="1" face="Tahoma"><br />
+              <br />
+            &nbsp;</font></td>
+        </tr>
+        <tr>
+          <td colspan="2" height="36"><font size="1" face="Tahoma">&#9658;Control de   Presupuestos<br />
+&#9658;Control de Pedidos<br />
+&#9658;Tracking de Pedidos<br />
+&#9658;Env&iacute;o de Confirmaci&oacute;n del   estado del Pedido<br />
+&#9658;Impresi&oacute;n de Etiquetas de Env&iacute;o<br />
+&#9658;Control de Cobro de   Pedidos y Facturas</font></td>
+        </tr>
+        <tr>
+          <td valign="center" width="351" height="19">&nbsp;</td>
+        </tr>
+      </table>
+      <P>&nbsp;</P>      
+      <font size="1" face="Tahoma">
+      </P>
+      </font></TD>
+  <TR>
+    <TD align=middle background="" colSpan=3>
+      <P 
+      align=center><INPUT  type=button value=Cerrar onClick=window.close()><FONT 
+      face="Tempus Sans ITC">&nbsp;</FONT><INPUT 
+       value='1' name='aVS002' size=5 value=1 name=""><FONT face="Tempus Sans ITC"> </FONT> <INPUT   onClick='compra();return false;' type=button value=Compra></FORM></P></TD></TR></TBODY></TABLE></CENTER>
+<P align=center><FONT face="Tempus Sans ITC" size=1><FONT face="Arial Narrow">Copyright (c) 2006 Software-Shop. 
+All rights reserved.</FONT>&nbsp;</FONT></P>
+</BODY></form>

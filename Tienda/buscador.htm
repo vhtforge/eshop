@@ -1,0 +1,243 @@
+<!---
+Make with AB-Shop version 3.0 Demo
+Date: 11/25/2006
+http://www.ab-shop.com 
+
+--->
+<html>  
+ <head>  
+ <META content="text/html; charset=iso-8859-1" http-equiv=Content-Type>    
+  <title>Advanced Search Engine
+  </title>
+  <script language='JavaScript'>
+var articulo = new Object();
+var direc = new Object();
+var nombre = new Object();
+direc[0] = 'f2offline0.htm#VS100'
+nombre[0] = 'Cibertienda'
+articulo[1]='offline,offline,ciber'
+articulo[2]='VS100'
+articulo[3]='Cibertienda'
+articulo[4]='1600'
+direc[1] = 'f2offline0.htm#VS101'
+nombre[1] = 'Everest'
+articulo[5]='everest,offline,off_line,off'
+articulo[6]='VS101'
+articulo[7]='Everest'
+articulo[8]='2900'
+direc[2] = 'f2offline1.htm#VS102'
+nombre[2] = 'InterIberica'
+articulo[9]='inter,iberica,interiberica,offline,off_line,off'
+articulo[10]='VS102'
+articulo[11]='InterIberica'
+articulo[12]='2100'
+direc[3] = 'f2offline1.htm#VS103'
+nombre[3] = 'Neostore'
+articulo[13]='neo,nestore,offline,off_line,off'
+articulo[14]='VS103'
+articulo[15]='Neostore'
+articulo[16]='2800'
+direc[4] = 'f2offline2.htm#VS104'
+nombre[4] = 'redtienda'
+articulo[17]='red,redtienda,tienda,off,offline,off_line'
+articulo[18]='VS104'
+articulo[19]='redtienda'
+articulo[20]='1750'
+direc[5] = 'f2offline2.htm#VS105'
+nombre[5] = 'Eurofull'
+articulo[21]='euro,full,eurofull,off,offline,off_line'
+articulo[22]='VS105'
+articulo[23]='Eurofull'
+articulo[24]='3470'
+direc[6] = 'f1online0.htm#VS001'
+nombre[6] = 'ATH Shop'
+articulo[25]='online,on_line,ath'
+articulo[26]='VS001'
+articulo[27]='ATH Shop'
+articulo[28]='3790'
+direc[7] = 'f1online0.htm#VS002'
+nombre[7] = 'ab-shop'
+articulo[29]='online,on_line,ab,shop'
+articulo[30]='VS002'
+articulo[31]='ab-shop'
+articulo[32]='4000'
+direc[8] = 'f1online1.htm#VS003'
+nombre[8] = 'e-Shop'
+articulo[33]='online,on_line,e,shop'
+articulo[34]='VS003'
+articulo[35]='e-Shop'
+articulo[36]='5300'
+direc[9] = 'f1online1.htm#VS004'
+nombre[9] = 'ShopFactory'
+articulo[37]='online,on_line,factory,shop'
+articulo[38]='VS004'
+articulo[39]='ShopFactory'
+articulo[40]='2900'
+direc[10] = 'f1online2.htm#VS005'
+nombre[10] = 'osCommerce'
+articulo[41]='online,on_line,os'
+articulo[42]='VS005'
+articulo[43]='osCommerce'
+articulo[44]='4800'
+direc[11] = 'f1online2.htm#VS006'
+nombre[11] = 'Shop On-line'
+articulo[45]='shop,online,on_line'
+articulo[46]='VS006'
+articulo[47]='Shop On-line'
+articulo[48]='4900'
+direc[12] = 'f1online3.htm#VS007'
+nombre[12] = 'SACE Online'
+articulo[49]='sace,online,on_line'
+articulo[50]='VS007'
+articulo[51]='SACE Online'
+articulo[52]='3700'
+var articulos=52;
+function buscar(texto,registro,campo){
+var resultcount=0;
+var q;
+var links='';
+var veces=0;
+var saltos=0;
+if (campo==0){
+q=1;
+saltos=1;
+}else{
+saltos=4;
+q=eval(campo);
+};
+for (q; q<=articulos; q=q+saltos)
+{
+veces++;
+if (articulo[q].toLowerCase().indexOf(texto.toLowerCase()) != -1){
+resultcount += 1;
+if (resultcount > eval(registro))
+{
+break;
+   }else{
+links=links + '<tr><td nowrap>';
+links=links + eval(resultcount) + ') <a href="' + direc[veces-1]+ '">' + nombre[veces-1] ;
+links = links + '</td></tr>';
+continue;
+   }
+            }
+}
+document.write('<html><head><title>Search Engine</title></head>');
+document.write('<body bgcolor="#ffffff" text="#000000" vlink="#000080" alink="#000080" link="#000080" background="">');
+document.write('<p align=center>Resultado de la b squeda:');
+document.write(' ' + texto + "</p></font>");
+if (links != '') {
+document.write('<table align=center cellspacing=2 cellpadding=4>');
+document.write('<tr><td>Art culo</font></td></tr>');
+document.write(links);
+document.write('</table>');document.write('<center><form><input type=button value="<<Volver" Onclick=history.go(-1) ></form></center>');
+document.write('</body></html>');
+} else {
+document.write('Art culo no encontrado</font>');
+document.write('<form><input type=button value="Volver" Onclick=history.go(-1)></form>');
+document.write('</body></html>');
+};
+};
+function validate_form()
+{
+var  txt = document.form.texto.value;
+newindex = document.form.registros.selectedIndex;
+registros = document.form.registros[newindex].value;
+newindexb = document.form.campos.selectedIndex;
+campo = document.form.campos[newindexb].value;
+if (txt.indexOf(".") != -1){
+alert("El car cter '.' Valor no valido"); return;}
+if (txt.indexOf("@") != -1){
+alert("El car cter '@' Valor no valido"); return;}
+if (txt.indexOf("!") != -1){
+alert("El car cter '!' Valor no valido"); return;}
+if (txt.indexOf("#") != -1){
+alert("El car cter '#' Valor no valido"); return;}
+if (txt.indexOf("$") != -1){
+alert("El car cter '$' Valor no valido"); return;}
+if (txt.indexOf("%") != -1){
+alert("El car cter '%' Valor no valido"); return;}
+if (txt.indexOf("^") != -1){
+alert("El car cter '^' Valor no valido"); return;}
+if (txt.indexOf("&") != -1){
+alert("El car cter '&' Valor no valido"); return;}
+if (txt.indexOf("*") != -1){
+alert("El car cter '*' Valor no valido"); return;}
+if (txt.indexOf("(") != -1){
+alert("El car cter '(' Valor no valido"); return;}
+if (txt.indexOf(")") != -1){
+alert("El car cter ')' Valor no valido"); return;}
+if (txt.indexOf("[") != -1){
+alert("El car cter '[' Valor no valido"); return;}
+if (txt.indexOf("]") != -1){
+alert("El car cter ']' Valor no valido"); return;}
+if (txt.indexOf(";") != -1){
+alert("El car cter ';' Valor no valido"); return;}
+if (txt.indexOf(":") != -1){
+alert("El car cter ':' Valor no valido"); return;}
+if (txt.indexOf("<") != -1){
+alert("El car cter '<' Valor no valido"); return;}
+if (txt.indexOf(">") != -1){
+alert("El car cter '>' Valor no valido"); return;}
+if (txt.indexOf("?") != -1){
+alert("El car cter '?' Valor no valido"); return;}
+if (txt.indexOf("=") != -1){
+alert("El car cter '=' Valor no valido"); return;}
+if (txt.indexOf("+") != -1){
+alert("El car cter '+' Valor no valido"); return;}
+if (txt==''){
+alert("Introduzca un valor valido"); return;}
+if (txt==null){
+alert("Introduzca un valor valido"); return;}
+else
+{
+buscar(txt, registros, campo);
+}
+}
+</script>
+  
+ </head>  
+ <BODY text=#000000 vLink=#000080 aLink=#000080 link=#000080 bgColor=#ffffff><form name="form" action="javascript:validate_form();">
+
+<P align=center><FONT 
+face="Tempus Sans ITC"></FONT>&nbsp;</P>
+<P align=center><FONT 
+face="Tempus Sans ITC"></FONT>&nbsp;</P>
+<P align=center>
+<TABLE style="WIDTH: 451px; HEIGHT: 123px" cellSpacing=2 cellPadding=4 
+width="85%" align=center border=0>
+  <TBODY>
+  <TR>
+    <TH align=middle background="" bgColor=#1086ef><FONT color=#ffffff 
+      size=1 New Roman ><FONT 
+      face="Tempus Sans ITC"><FONT size=3 
+     >B squeda</FONT> </FONT> 
+      </FONT></TH>
+  <TR>
+    <TD align=left width="100%" background="">
+      <P><FONT size=1><FONT color=#6f6f00><FONT New Roman ><FONT face="Tempus Sans ITC"><FONT 
+      color=#000000 size="3">Buscar</FONT>&nbsp;</FONT>
+        <INPUT  size=30 
+      value='' name='texto'><FONT 
+      face="Tempus Sans ITC">&nbsp;<BR></FONT></FONT></FONT></FONT><FONT size=1><INPUT  type=submit value=Buscar name=submit><FONT 
+      face="Tempus Sans ITC"> </FONT> <INPUT type=reset value=Borrar name=reset><FONT 
+      face="Tempus Sans ITC"> </FONT> </FONT></P>
+      <P><FONT color=#9b2632 size="3" New Roman ><FONT color=#6f6f00><FONT 
+      face="Tempus Sans ITC"><FONT color=#000000>Mostrar primeros</FONT>:</FONT>  </FONT></FONT><FONT color=#9b2632 New Roman >
+        <SELECT 
+      id=registros size=1 name=registros> <OPTION value=25 selected>25<OPTION 
+        value=50>50<OPTION value=75>75<OPTION value=100>100<OPTION 
+        value=150>150<OPTION value=200>200</OPTION></SELECT><FONT face="Tempus Sans ITC"> <FONT size=1><FONT 
+      color=#6f6f00>: </FONT></FONT></FONT><SELECT SIZE=1 NAME="campos">
+<option selected value="1">Palabras Clave
+<option value='2'>Referencia
+<option value='3'>Nombre
+<option value='4'>Precio
+</SELECT>
+<FONT 
+      face="Tempus Sans ITC"> 
+      <FONT size=1></FONT></FONT></FONT></P></TD></TD></TR></TBODY></TABLE></P>
+<P align=center><FONT face="Tempus Sans ITC" size=1><FONT face="Arial Narrow">Copyright (c) 2006 Software-Shop. 
+All rights reserved.</FONT>    
+  <BR></FONT></P>            
+      </BODY>          
+     </html>

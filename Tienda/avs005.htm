@@ -1,0 +1,132 @@
+<html>    
+ <head>    
+ <META content="text/html; charset=iso-8859-1" http-equiv=Content-Type>        
+  <title>Pantalla Detalle Artículo    
+  </title>
+<script>
+function compra()
+{
+AVS005(document.forms['jVS005'].aVS005.value,document.forms[0].name,document.forms["jVS005"].subtotal.value);
+}
+function AVS005(cantidad,formulario,subtotal){
+if (cantidad<=0)
+{
+    alert("NÚMERO ARTÍCULOS>0");
+}
+else
+{
+precio_opciones(formulario);
+window.opener.parent.frames['cesta'].cesta(10,opciones,cantidad,formulario,subtotal);
+window.close();
+}
+};
+</script>
+
+
+<script src='fx1online2.js'></script>    
+ </head>    
+ <BODY text=#000000 vLink=#000080 aLink=#000080 link=#000080 bgColor=#ffffff onLoad=carga_opciones()><form name='jVS005'>
+<input type=hidden name=subtotal value=0>
+<CENTER><FONT face="Tempus Sans ITC" size=+0><B>Detalles Art.&nbsp;osCommerce 
+</B></FONT></CENTER>
+<CENTER>
+<TABLE cellSpacing=2 cellPadding=4 width="85%" border=0>
+  <TBODY>
+  <TR>
+    <TH background="" colSpan=3><FONT 
+      face="Tempus Sans ITC"></FONT></TH></TR>
+  <TR>
+    <TD background="" rowSpan=2>
+      <CENTER><FONT face="Tempus Sans ITC" size=+0>VS005<BR></FONT><TEXTAREA id=cuenta style="BORDER-TOP-WIDTH: 0px; BORDER-LEFT-WIDTH: 0px; FONT-SIZE: 12px; BORDER-BOTTOM-WIDTH: 0px; OVERFLOW: auto; WIDTH: 241px; COLOR: #000000; HEIGHT: 136px; BORDER-RIGHT-WIDTH: 0px; font-face: Courier New" name=cuenta rows=5 readOnly cols=22></textarea><FONT face="Tempus Sans ITC"> </FONT> </CENTER></TD></TR>
+  <TR>
+    <TD width=100 background="" colSpan=2>
+      <CENTER>
+        <img src="img/osC.jpg" width="88" height="112">
+      </CENTER></TD></TR>
+  <TR>
+    <TD width="100%" background="" colSpan=3>
+      <P align=center><FONT 
+      face="Tempus Sans ITC"><P><FONT face=Tahoma size=1>Funcionalidad para 
+clientes:</FONT></P>
+<UL>
+  <LI>
+  <DIV align=justify><FONT face=Tahoma size=1>Cuentas de clientes </FONT></DIV>
+  <LI>
+  <DIV align=justify><FONT face=Tahoma size=1>Libretas de direcciones para los 
+  clientes (otras direcciones de envío) </FONT></DIV>
+  <LI>
+  <DIV align=justify><FONT face=Tahoma size=1>Histórico de pedidos </FONT></DIV>
+  <LI>
+  <DIV align=justify><FONT face=Tahoma size=1>Cesta de la compra temporal (sin 
+  estar registrado) y permanente (registrado) </FONT></DIV>
+  <LI>
+  <DIV align=justify><FONT face=Tahoma size=1>Búsqueda en el catálogo por 
+  productos o fabricantes </FONT></DIV>
+  <LI>
+  <DIV align=justify><FONT face=Tahoma size=1>Comentarios de los clientes sobre 
+  los productos </FONT></DIV>
+  <LI>
+  <DIV align=justify><FONT face=Tahoma size=1>Notificaciones vía e-mail 
+  </FONT></DIV>
+  <LI>
+  <DIV align=justify><FONT face=Tahoma size=1>Transacciones seguras vía SSL 
+  </FONT></DIV>
+  <LI>
+  <DIV align=justify><FONT face=Tahoma size=1>Se muestra la cantidad de 
+  productos en cada categoría </FONT></DIV>
+  <LI>
+  <DIV align=justify><FONT face=Tahoma size=1>Lista de Los Más Vendidos 
+  </FONT></DIV>
+  <LI>
+  <DIV align=justify><FONT face=Tahoma size=1>Se muestran productos relacionados 
+  que otros clientes han comprado </FONT></DIV>
+  <LI>
+  <DIV align=justify><FONT face=Tahoma size=1>Etc...</FONT></DIV></LI></UL>
+<P align=justify><FONT face=Tahoma size=1>Funcionalidad 
+administrativa:</FONT></P>
+<UL>
+  <LI>
+  <DIV align=justify><FONT face=Tahoma size=1>Nuevo diseño más amigable 
+  </FONT></DIV>
+  <LI>
+  <DIV align=justify><FONT face=Tahoma size=1>Añadir/Editar/Eliminar categorías, 
+  productos, fabricantes, clientes y comentarios </FONT></DIV>
+  <LI>
+  <DIV align=justify><FONT face=Tahoma size=1>Estructura Categorías-Categorías 
+  </FONT></DIV>
+  <LI>
+  <DIV align=justify><FONT face=Tahoma size=1>Estadísticas de productos y 
+  clientes </FONT></DIV>
+  <LI>
+  <DIV align=justify><FONT face=Tahoma size=1>Atributos de productos dinámicos 
+  </FONT></DIV>
+  <LI>
+  <DIV align=justify><FONT face=Tahoma size=1>Zonas de impuestos, tipos y 
+  porcentajes </FONT></DIV>
+  <LI>
+  <DIV align=justify><FONT face=Tahoma size=1>Parámetros de configuración en la 
+  base de datos para edición remota </FONT></DIV>
+  <LI>
+  <DIV align=justify><FONT face=Tahoma size=1>El módulo de administración no 
+  está unido al catálogo (puede ser instalado en otro servidor) </FONT></DIV>
+  <LI>
+  <DIV align=justify><FONT face=Tahoma size=1>Módulos de pago y envíos 
+  </FONT></DIV>
+  <LI>
+  <DIV align=justify><FONT face=Tahoma size=1>Conexión a los servidores de 
+  conversión de moneda de oanda.com para tiendas multimoneda </FONT></DIV>
+  <LI>
+  <DIV align=justify><FONT face=Tahoma size=1>Decidir qué visualizar (y en qué 
+  orden) en las listas de productos </FONT></DIV>
+  <LI>
+  <DIV align=justify><FONT face=Tahoma size=1>Utilidad de copia de 
+  seguridad</FONT></DIV></LI></UL></FONT></P></TD>
+  <TR>
+    <TD align=middle background="" colSpan=3>
+      <P 
+      align=center><INPUT  type=button value=Cerrar onClick=window.close()><FONT 
+      face="Tempus Sans ITC">&nbsp;</FONT><INPUT 
+       value='1' name='aVS005' size=5 value=1 name=""><FONT face="Tempus Sans ITC"> </FONT> <INPUT   onClick='compra();return false;' type=button value=Compra></FORM></P></TD></TR></TBODY></TABLE></CENTER>
+<P align=center><FONT face="Tempus Sans ITC" size=1><FONT face="Arial Narrow">Copyright (c) 2006 Software-Shop. 
+All rights reserved.</FONT>&nbsp;</FONT></P>
+</BODY></form>

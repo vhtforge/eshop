@@ -1,0 +1,78 @@
+<html>    
+ <head>    
+ <META content="text/html; charset=iso-8859-1" http-equiv=Content-Type>        
+  <title>Pantalla Detalle Artículo        
+  </title>
+<script>
+function compra()
+{
+AVS104(document.forms['jVS104'].aVS104.value,document.forms[0].name,document.forms["jVS104"].subtotal.value);
+}
+function AVS104(cantidad,formulario,subtotal){
+if (cantidad<=0)
+{
+    alert("NÚMERO ARTÍCULOS>0");
+}
+else
+{
+precio_opciones(formulario);
+window.opener.parent.frames['cesta'].cesta(4,opciones,cantidad,formulario,subtotal);
+window.close();
+}
+};
+</script>
+
+
+<script src='fx2offline2.js'></script>    
+ </head>    
+ <BODY text=#000000 vLink=#000080 aLink=#000080 link=#000080 bgColor=#ffffff onLoad=carga_opciones()><form name='jVS104'>
+<input type=hidden name=subtotal value=0>
+<CENTER><FONT face="Tempus Sans ITC" size=+0><B>Detalles Art.&nbsp;redtienda 
+</B></FONT></CENTER>
+<CENTER>
+<TABLE cellSpacing=2 cellPadding=4 width="85%" border=0>
+  <TBODY>
+  <TR>
+    <TH background="" colSpan=3><FONT 
+      face="Tempus Sans ITC"></FONT></TH></TR>
+  <TR>
+    <TD background="" rowSpan=2>
+      <CENTER><FONT face="Tempus Sans ITC" size=+0>VS104<BR></FONT><TEXTAREA id=cuenta style="BORDER-TOP-WIDTH: 0px; BORDER-LEFT-WIDTH: 0px; FONT-SIZE: 12px; BORDER-BOTTOM-WIDTH: 0px; OVERFLOW: auto; WIDTH: 241px; COLOR: #000000; HEIGHT: 136px; BORDER-RIGHT-WIDTH: 0px; font-face: Courier New" name=cuenta rows=5 readOnly cols=22></textarea><FONT face="Tempus Sans ITC"> </FONT> </CENTER></TD></TR>
+  <TR>
+    <TD width=100 background="" colSpan=2>
+      <CENTER>
+        <img src="img/redtienda.jpg" width="109" height="114">
+      </CENTER></TD></TR>
+  <TR>
+    <TD width="100%" background="" colSpan=3>
+      <P align=center><FONT 
+      face="Tempus Sans ITC"><P><FONT face=Tahoma color=#330099 size=1>Beneficios clave</FONT></P>
+<UL>
+  <LI><FONT face=Tahoma size=1>Una tienda en línea profesional con su propio 
+  diseño y contenido </FONT>
+  <LI><FONT face=Tahoma size=1>Un carro de compras que facilita pedidos de 
+  múltiples productos </FONT>
+  <LI><FONT face=Tahoma size=1>100% gratis para comenzar y operar </FONT>
+  <LI><FONT face=Tahoma size=1>Totalmente en español (y/o inglés) </FONT>
+  <LI><FONT face=Tahoma size=1>Super-fácil de aprender y usar </FONT>
+  <LI><FONT face=Tahoma size=1>Basado en el navegador Web y localizado en un 
+  servidor de fácil acceso </FONT>
+  <LI><FONT face=Tahoma size=1>Usa una tecnología fuerte, confiable, y segura 
+  </FONT>
+  <LI><FONT face=Tahoma size=1>Gran cantidad de características inteligentes 
+  para automatizar las tareas diarias </FONT>
+  <LI><FONT face=Tahoma size=1>Maneja tu tienda en línea (una vez que sea 
+  lanzada) </FONT>
+  <LI><FONT face=Tahoma size=1>Sin publicidad de terceros en tu tienda en línea 
+  </FONT>
+  <LI><FONT face=Tahoma size=1>Muchos recursos en línea y actualizaciones 
+  gratuitas de nuevas funciones (de por vida)</FONT> </LI></UL></FONT></P></TD>
+  <TR>
+    <TD align=middle background="" colSpan=3>
+      <P 
+      align=center><INPUT  type=button value=Cerrar onClick=window.close()><FONT 
+      face="Tempus Sans ITC">&nbsp;</FONT><INPUT 
+       value='1' name='aVS104' size=5 value=1 name=""><FONT face="Tempus Sans ITC"> </FONT> <INPUT   onClick='compra();return false;' type=button value=Compra></FORM></P></TD></TR></TBODY></TABLE></CENTER>
+<P align=center><FONT face="Tempus Sans ITC" size=1><FONT face="Arial Narrow">Copyright (c) 2006 Software-Shop. 
+All rights reserved.</FONT>&nbsp;</FONT></P>
+</BODY></form>

@@ -1,0 +1,26 @@
+<html>
+ <head>
+ <META content="text/html; charset=iso-8859-1" http-equiv=Content-Type>
+  <title>Cesta</title>
+  <script src='opciones.js'>
+  </script>
+  <script src='rollover.js'>
+  </script>
+ </head>
+ <BODY text=#000000 vLink=#000080 aLink=#000080 link=#000080 bgColor=#ffffff background="img/wallpaperpk.jpg"  onLoad=reload_pedido()><form>
+<P>
+<DIV align=left>
+<TABLE height="72" cellSpacing=1 cellPadding=1 width="631" background="" 
+border=0 style="WIDTH: 631px; HEIGHT: 72px">
+  <TBODY>
+  <TR>
+    <TD width="100%" background=""><A  onmouseover="window.status='Revisar Cesta'; return true" onmouseout="window.status=''; return true"  href="javascript:buscar()"><IMG id=imagen_buscar onmouseover="check_on(this.name,'img/buscar_on.png')" onmouseout="check_off(this.name,'img/buscar_off.png')" alt=Buscar src="img/buscar_off.png" border =0 name=imagen_buscar></a> 
+      <A  onmouseover="window.status='Inicio'; return true" onmouseout="window.status=''; return true"  href="javascript:inicio()"><IMG id=imagen_inicio onmouseover="check_on(this.name,'img/inicio_on.png')" onmouseout="check_off(this.name,'img/inicio_off.png')" alt=incio src="img/inicio_off.png" border =0 name=imagen_inicio></a> 
+      <A  onmouseover="window.status='Revisar Cesta'; return true" onmouseout="window.status=''; return true"  href="javascript:chequear_cesta()"><IMG id=imagen_revisar_cesta onmouseover="check_on(this.name,'img/revisar_on.png')" onmouseout="check_off(this.name,'img/revisar_off.png')" alt=Revisar src="img/revisar_off.png" border =0 name=imagen_revisar_cesta></a> 
+      <A  onmouseover="window.status='Revisar Cesta'; return true" onmouseout="window.status=''; return true"  href="javascript:vaciar_cesta()"><IMG id=imagen_vaciar_cesta onmouseover="check_on(this.name,'img/vaciar_on.png')" onmouseout="check_off(this.name,'img/vaciar_off.png')" alt=Vaciar src="img/vaciar_off.png" border =0 name=imagen_vaciar_cesta></a></TD>
+    <TD align=left width="100%" background=""><INPUT  
+      style="WIDTH: 121px; HEIGHT: 22px" 
+value=0 name='total' OnFocus='blur()'></TD></TR></TBODY></TABLE>
+<TABLE id=cesta>
+  <TBODY></TBODY></TABLE></DIV>
+ </form></BODY>
