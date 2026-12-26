@@ -41,5 +41,39 @@ body {
 <p>&nbsp;</p>
 <p>&nbsp;</p>
 <p>&nbsp;</p>
+
+
+<!-- Cloudflare KV: Global visitor tracking (Write only script for two sites: POST) -->
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    const sitios = [
+      { 
+        nombre: "vhtforge", 
+        url: "https://visitas.vhtforge.workers.dev/?site=vhtforge" 
+      },
+      { 
+        nombre: "vhtforge-fotolog", 
+        url: "https://visitas.vhtforge.workers.dev/?site=vhtforge-eshop" 
+      }
+    ];
+    sitios.forEach(sitio => {
+      const claveSesion = `visita_registrada_${sitio.nombre}`;
+      if (sessionStorage.getItem(claveSesion)) return;
+      fetch(sitio.url, { method: "POST" })
+        .then(res => {
+          if (res.ok) {
+            sessionStorage.setItem(claveSesion, "true");
+          } else {
+            console.warn(`Fallo en ${sitio.nombre}: Código ${res.status}`);
+          }
+        })
+        .catch(err => {
+          console.error(`Error de conexión con ${sitio.nombre}:`, err);
+        });
+    });
+  });
+</script>
+
+
 </body>
 </html>
